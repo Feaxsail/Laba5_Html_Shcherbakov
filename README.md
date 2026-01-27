@@ -17,3 +17,10 @@
 
 *Пример:*
 `<h1>Это заголовок</h1>`
+
+<h2>Базовые HTML-теги</h2>
+    <p>HTML позволяет <strong>выделять</strong> текст и делать <em>акценты</em>.</p>
+    <hr />
+    <p><a href="https://github.com/Feaxsail"> Мой GitHub </a></p>
+    <p><img src="/img/gitPushLab5_SHcherbakov.png" alt="хз"></p>
+    
