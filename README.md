@@ -23,4 +23,16 @@
     <hr />
     <p><a href="https://github.com/Feaxsail"> Мой GitHub </a></p>
     <p><img src="/img/gitPushLab5_SHcherbakov.png" alt="хз"></p>
-    
+
+    # Базовые HTML-теги
+
+## Примеры:
+```html
+<h2>Заголовок</h2>
+<p>Абзац текста</p>
+<strong>Жирный</strong>
+<em>Курсив</em>
+<hr>
+<a href="https://example.com">Ссылка</a>
+<img src="example.jpg" alt="Описание">
+```
